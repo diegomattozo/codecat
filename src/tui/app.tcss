@@ -1,0 +1,174 @@
+Screen {
+    align: center middle;
+}
+
+#home {
+    width: 85;
+    max-width: 100;
+    min-width: 40;
+    height: auto;
+    padding: 1 2;
+    border: round $accent;
+    background: $panel;
+}
+
+#source-form,
+#source-status {
+    width: 1fr;
+    height: auto;
+}
+
+#selection {
+    width: 1fr;
+    height: 1fr;
+    max-width: 140;
+    min-width: 40;
+    padding: 1 2;
+    border: round $accent;
+    background: $panel;
+}
+
+#headline {
+    content-align: center middle;
+    text-style: bold;
+    color: $text;
+    margin: 0 0 1 0;
+}
+
+#tagline {
+    content-align: center middle;
+    color: $text-muted;
+    margin: 0 0 1 0;
+}
+
+#mascot {
+    content-align: center middle;
+    text-style: bold;
+    margin: 1 0 2 0;
+    color: $accent;
+}
+
+.form-row {
+    width: 1fr;
+    height: auto;
+    margin: 0 0 1 0;
+}
+
+#source-type {
+    width: 20;
+    margin: 0 1 0 0;
+}
+
+#source-input {
+    width: 1fr;
+}
+
+.field {
+    width: 1fr;
+    height: auto;
+}
+
+.field-label {
+    margin: 0 0 1 0;
+    color: $text-muted;
+}
+
+.field-help {
+    margin: 1 0 0 0;
+    color: $text-muted;
+    text-style: dim;
+}
+
+#max-size-field {
+    width: 28;
+    margin: 0 0 0 1;
+}
+
+#actions {
+    height: auto;
+    margin-top: 1;
+    align-horizontal: right;
+}
+
+#selection-actions {
+    height: auto;
+    margin-top: 1;
+    align-horizontal: right;
+}
+
+#selection-actions Button {
+    width: auto;
+    min-width: 10;
+}
+
+#selection-controls {
+    height: auto;
+}
+
+#tree-panel {
+    height: 1fr;
+    min-height: 10;
+    border: round $surface;
+    padding: 0 1;
+    margin: 1 0;
+}
+
+#file-tree {
+    height: 1fr;
+}
+
+.hidden {
+    display: none;
+}
+
+#home.stacked {
+    width: 1fr;
+    min-width: 0;
+    margin: 1;
+}
+
+#home.stacked .form-row {
+    layout: vertical;
+}
+
+#home.stacked #source-type,
+#home.stacked #source-input,
+#home.stacked #max-size-field {
+    width: 1fr;
+    margin: 0;
+}
+
+#validation-message {
+    color: $error;
+    min-height: 1;
+    margin: 0 0 1 0;
+}
+
+#progress-status,
+#progress-summary {
+    color: $text-muted;
+    min-height: 1;
+}
+
+#selection-source-summary,
+#selection-summary,
+#selection-progress-status,
+#selection-progress-summary {
+    min-height: 1;
+}
+
+#selection-source-summary,
+#selection-summary,
+#selection-progress-status,
+#selection-progress-summary {
+    color: $text-muted;
+}
+
+#selection-validation {
+    color: $error;
+    min-height: 1;
+}
+
+#progress-status {
+    margin: 1 0 0 0;
+}
