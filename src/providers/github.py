@@ -1,6 +1,7 @@
 import re
 import shutil
 import subprocess
+from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from core.contracts import Provider
@@ -45,7 +46,7 @@ class GitHubProvider(Provider):
             reason = stderr_text.splitlines()[-1] if stderr_text else "unknown git error"
             raise RuntimeError(f"Failed to clone GitHub repository: {reason}") from exc
 
-        self._resolved_root = clone_target
+        self._resolved_root = str(Path(clone_target).resolve())
         return self._resolved_root
 
     def cleanup(self) -> None:
